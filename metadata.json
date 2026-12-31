@@ -1,0 +1,6 @@
+{
+  "name": "BMW M4 CSL Simulator – Bahrain",
+  "description": "Playable 3D driving simulator featuring the BMW M4 CSL on Bahrain's Sheikh Isa Bin Salman Highway with realistic RWD physics, customisation garage, AI traffic, weather, and procedural audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
